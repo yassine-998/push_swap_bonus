@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: yaelaaja <yaelaaja@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/20 16:07:16 by yaelaaja          #+#    #+#             */
-/*   Updated: 2026/12/20 18:15:00 by yaelaaja         ###   ########.fr       */
+/*   Created: 2026/12/20 16:07:16 by username          #+#    #+#             */
+/*   Updated: 2026/12/30 14:01:58 by yaelaaja         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,7 +51,10 @@ int	main(int ac, char **av)
 		return (0);
 	a = NULL;
 	b = NULL;
-	bench = (t_bench){0};
+	bench = (t_bench)
+	{
+		0
+	};
 	if (!parse_input(ac, av, &a, &opt))
 		return (1);
 	bench_disorder(a, &bench);

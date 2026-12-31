@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   checker_operations_1.c                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: yaelaaja <yaelaaja@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/30 13:19:27 by username          #+#    #+#             */
+/*   Updated: 2026/12/30 13:29:21 by yaelaaja         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "push_swap.h"
 
 int	checker_execute(int op, t_stack **a, t_stack **b)
@@ -23,8 +35,7 @@ int	checker_execute(int op, t_stack **a, t_stack **b)
 	else if (op == OP_RRB)
 		checker_reverse_rotate(b);
 	else if (op == OP_RRR)
-		return (checker_reverse_rotate(a),
-			checker_reverse_rotate(b), 1);
+		return ((checker_reverse_rotate(a), checker_reverse_rotate(b), 1));
 	else
 		return (0);
 	return (1);

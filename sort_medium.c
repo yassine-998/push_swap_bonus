@@ -5,15 +5,15 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: yaelaaja <yaelaaja@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/19 05:17:04 by yaelaaja          #+#    #+#             */
-/*   Updated: 2026/12/20 18:15:00 by yaelaaja         ###   ########.fr       */
+/*   Created: 2026/12/19 05:17:04 by username          #+#    #+#             */
+/*   Updated: 2026/12/31 15:37:27 by yaelaaja         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	sort_chunks(t_stack **stack_a, t_stack **stack_b, int size_chunk,
-		t_bench *bench)
+void sort_chunks(t_stack * *stack_a, t_stack * *stack_b,
+	int	size_chunk, t_bench *bench)
 {
 	int	boundary;
 	int	fake_size;
